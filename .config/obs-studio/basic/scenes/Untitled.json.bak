@@ -1,7 +1,7 @@
 {
     "name": "Untitled",
     "DesktopAudioDevice1": {
-        "prev_ver": 553648131,
+        "prev_ver": 553713664,
         "name": "Desktop Audio",
         "uuid": "aac3d560-989b-4774-8a1d-fa9fe71760d8",
         "id": "pulse_output_capture",
@@ -35,7 +35,7 @@
         "private_settings": {}
     },
     "AuxAudioDevice1": {
-        "prev_ver": 553648131,
+        "prev_ver": 553713664,
         "name": "Mic/Aux",
         "uuid": "963583cd-2f98-4b75-920b-7cb9958f1a27",
         "id": "pulse_input_capture",
@@ -70,7 +70,7 @@
     },
     "sources": [
         {
-            "prev_ver": 553648131,
+            "prev_ver": 553713664,
             "name": "Screen Capture (PipeWire)",
             "uuid": "c6f9f6d7-6959-4660-980b-9f7896287597",
             "id": "pipewire-screen-capture-source",
@@ -97,7 +97,7 @@
             "private_settings": {}
         },
         {
-            "prev_ver": 553648131,
+            "prev_ver": 553713664,
             "name": "Scene",
             "uuid": "a063aeda-aa45-490f-81f6-0444c6b1a4d4",
             "id": "scene",
@@ -225,7 +225,7 @@
     "saved_projectors": [],
     "preview_locked": false,
     "scaling_enabled": false,
-    "scaling_level": -18,
+    "scaling_level": -9,
     "scaling_off_x": 0.0,
     "scaling_off_y": 0.0,
     "modules": {
