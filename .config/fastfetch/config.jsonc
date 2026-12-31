@@ -3,7 +3,7 @@
   "logo": {
     "source": "~/.config/fastfetch/fastfetch_img.png",
     "type": "kitty-direct",
-    "width": 35,
+    "width": 30,
     "padding": {
       "top": 3,
       "left": 2
